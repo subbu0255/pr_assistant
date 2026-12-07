@@ -17,3 +17,7 @@ def test_greet_rejects_empty_name():
 
 def test_farewell_returns_goodbye():
     assert farewell("Asha") == "Goodbye, Asha!"
+
+def test_farewell_strips_whitespace():
+    assert farewell(" Asha ") == "Goodbye, Asha!"
+
